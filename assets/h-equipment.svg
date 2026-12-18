@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 64" width="1200" height="64" role="img" aria-label="Equipment">
+  <defs>
+    <linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#c9a961" stop-opacity="0"/><stop offset="1" stop-color="#c9a961"/></linearGradient>
+    <linearGradient id="r" x1="0" x2="1"><stop offset="0" stop-color="#c9a961"/><stop offset="1" stop-color="#c9a961" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="1200" height="64" rx="12" fill="#0c0b0a"/>
+  <rect x="80" y="31.5" width="401" height="1.2" fill="url(#l)"/>
+  <rect x="719" y="31.5" width="401" height="1.2" fill="url(#r)"/>
+  <path d="M481 32l5-5 5 5-5 5z M709 32l5-5 5 5-5 5z" fill="#c9a961"/>
+  <text x="600" y="39" text-anchor="middle" textLength="178" lengthAdjust="spacingAndGlyphs" style="font:600 20px Georgia,'Times New Roman',serif;letter-spacing:6px;fill:#d9c9a0">EQUIPMENT</text>
+</svg>

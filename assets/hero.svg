@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-labelledby="t d">
+  <title id="t">Micael Lima</title>
+  <desc id="d">Micael Lima, product-minded full-stack engineer from Belém, Brazil, written like a Souls-like area title over a bonfire with rising embers.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c0b0a"/>
+      <stop offset="1" stop-color="#16110c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="100%" r="62%">
+      <stop offset="0" stop-color="#ff7a2f" stop-opacity=".38"/>
+      <stop offset=".4" stop-color="#8a3410" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#0c0b0a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rule" x1="0" x2="1">
+      <stop offset="0" stop-color="#c9a961" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#c9a961"/>
+      <stop offset="1" stop-color="#c9a961" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fire" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#ffcf7a"/>
+      <stop offset=".45" stop-color="#ff7a2f"/>
+      <stop offset="1" stop-color="#b3260e" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .title{font:600 74px Georgia,'Times New Roman',serif;letter-spacing:16px;fill:#ece3cf;opacity:0;animation:arrive 1.6s ease-out forwards}
+    .sub{font:600 14px 'Segoe UI',Helvetica,Arial,sans-serif;letter-spacing:7px;fill:#c9a961;opacity:0;animation:arrive 1.4s .5s ease-out forwards}
+    .rule{transform-box:fill-box;transform-origin:50% 50%;transform:scaleX(0);animation:open 2.2s .1s ease-out forwards}
+    .line{font:italic 21px Georgia,'Times New Roman',serif;fill:#b9b0a0;opacity:0;animation:cycle 12s infinite}
+    .l2{animation-delay:4s}.l3{animation-delay:8s}
+    .flame{transform-box:fill-box;transform-origin:50% 100%;animation:flicker 1.6s ease-in-out infinite alternate}
+    .f2{animation-duration:1.1s;animation-delay:-.4s}.f3{animation-duration:1.9s;animation-delay:-.9s}
+    .ember{fill:#ffb15c;opacity:0;animation:rise linear infinite}
+    @keyframes arrive{from{opacity:0}to{opacity:1}}
+    @keyframes open{to{transform:scaleX(1)}}
+    @keyframes cycle{0%{opacity:0}5%,28%{opacity:1}33%,100%{opacity:0}}
+    @keyframes flicker{0%{transform:scale(1,1) skewX(0)}50%{transform:scale(.94,1.08) skewX(3deg)}100%{transform:scale(1.04,.93) skewX(-3deg)}}
+    @keyframes rise{0%{opacity:0;transform:translate(0,0)}12%{opacity:.95}100%{opacity:0;transform:translate(var(--dx),-250px)}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}.title,.sub,.l1{opacity:1}.rule{transform:none}}
+  </style>
+
+  <rect width="1200" height="420" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="420" rx="18" fill="url(#glow)"/>
+  <rect x=".5" y=".5" width="1199" height="419" rx="18" fill="none" stroke="#2b241b"/>
+
+  <rect class="rule" x="290" y="96" width="620" height="1.5" fill="url(#rule)"/>
+  <text class="title" x="600" y="178" text-anchor="middle">MICAEL LIMA</text>
+  <text class="sub" x="600" y="222" text-anchor="middle">PRODUCT-MINDED FULL-STACK ENGINEER · BELÉM, BRAZIL</text>
+  <rect class="rule" x="290" y="246" width="620" height="1.5" fill="url(#rule)"/>
+
+  <text class="line l1" x="600" y="292" text-anchor="middle">starts from the business problem, owns it to production</text>
+  <text class="line l2" x="600" y="292" text-anchor="middle">Go · TypeScript · Python, front and back</text>
+  <text class="line l3" x="600" y="292" text-anchor="middle">treats production incidents like boss fights</text>
+
+  <!-- bonfire: ash mound, coiled sword, flames -->
+  <ellipse cx="600" cy="404" rx="70" ry="10" fill="#1d1712"/>
+  <ellipse cx="600" cy="400" rx="44" ry="7" fill="#2a2018"/>
+  <path class="flame" d="M600 400c-26-6-32-30-18-52 4 12 10 16 14 16-6-20 2-40 18-52-4 16 4 26 12 36 8 12 6 40-26 52z" fill="url(#fire)"/>
+  <path class="flame f2" d="M586 401c-14-6-16-22-6-34 2 8 6 10 9 10-2-10 3-20 10-26-1 10 3 16 7 22 4 8 2 22-20 28z" fill="url(#fire)" opacity=".85"/>
+  <path class="flame f3" d="M616 401c-10-5-12-17-4-26 1 6 4 8 6 8-1-8 2-15 8-20-1 8 2 12 5 17 3 6 1 16-15 21z" fill="url(#fire)" opacity=".8"/>
+  <g transform="rotate(-8 600 400)">
+    <rect x="598" y="318" width="4" height="78" rx="1" fill="#8f8a80"/>
+    <rect x="589" y="330" width="22" height="4" rx="1" fill="#6d665b"/>
+    <rect x="598.5" y="306" width="3" height="24" fill="#4a4036"/>
+    <circle cx="600" cy="304" r="3.2" fill="#6d665b"/>
+  </g>
+
+  <g>
+    <circle class="ember" cx="596" cy="372" r="1.8" style="--dx:-18px;animation-duration:4.2s"/>
+    <circle class="ember" cx="604" cy="376" r="1.4" style="--dx:22px;animation-duration:5.1s;animation-delay:.6s"/>
+    <circle class="ember" cx="590" cy="380" r="2.2" style="--dx:-40px;animation-duration:6.3s;animation-delay:1.1s"/>
+    <circle class="ember" cx="610" cy="370" r="1.2" style="--dx:34px;animation-duration:4.8s;animation-delay:1.7s"/>
+    <circle class="ember" cx="600" cy="366" r="1.6" style="--dx:6px;animation-duration:3.9s;animation-delay:2.3s"/>
+    <circle class="ember" cx="594" cy="378" r="1.1" style="--dx:-56px;animation-duration:5.6s;animation-delay:2.9s"/>
+    <circle class="ember" cx="608" cy="382" r="2" style="--dx:48px;animation-duration:6.6s;animation-delay:3.4s"/>
+    <circle class="ember" cx="602" cy="374" r="1.3" style="--dx:-10px;animation-duration:4.4s;animation-delay:3.9s"/>
+    <circle class="ember" cx="586" cy="384" r="1.5" style="--dx:-26px;animation-duration:5.2s;animation-delay:4.5s"/>
+    <circle class="ember" cx="614" cy="378" r="1.7" style="--dx:18px;animation-duration:4.6s;animation-delay:5s"/>
+    <circle class="ember" cx="598" cy="380" r="1" style="--dx:64px;animation-duration:7s;animation-delay:.3s"/>
+    <circle class="ember" cx="606" cy="368" r="1.4" style="--dx:-34px;animation-duration:5.8s;animation-delay:2s"/>
+  </g>
+</svg>

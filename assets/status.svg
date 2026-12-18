@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" role="img" aria-labelledby="t d">
+  <title id="t">Status screen</title>
+  <desc id="d">A Souls-like status screen. Micael Lima, full-stack engineer from Belém, Brazil, at Starti working on Vituax and EdgeDNS, 5 years in the field. Strongest in back end (Go, Bun, Elysia, NestJS) and front end (Vue, Svelte, React), then product, data, AI agents and ops.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c0b0a"/><stop offset="1" stop-color="#15110d"/></linearGradient>
+    <linearGradient id="gold" x1="0" x2="1"><stop offset="0" stop-color="#8a6a2c"/><stop offset="1" stop-color="#e8c574"/></linearGradient>
+  </defs>
+  <style>
+    .t{font:600 18px Georgia,'Times New Roman',serif;letter-spacing:6px;fill:#d9c9a0}
+    .k{font:600 11.5px 'Segoe UI',Helvetica,Arial,sans-serif;letter-spacing:2.5px;fill:#8a8275}
+    .v{font:19px Georgia,'Times New Roman',serif;fill:#ece3cf}
+    .h{font:italic 13px Georgia,'Times New Roman',serif;fill:#8a8275}
+    .a{font:19px Georgia,'Times New Roman',serif;fill:#ece3cf}
+    .n{font:600 20px Georgia,'Times New Roman',serif;fill:#e8c574}
+    .bar{transform-box:fill-box;transform-origin:0 50%;transform:scaleX(0);animation:fill 1.4s cubic-bezier(.2,.7,.2,1) forwards}
+    @keyframes fill{to{transform:scaleX(1)}}
+    @media (prefers-reduced-motion:reduce){.bar{animation:none;transform:none}}
+  </style>
+  <rect width="1200" height="470" rx="16" fill="url(#bg)"/><rect x=".5" y=".5" width="1199" height="469" rx="16" fill="none" stroke="#2b241b"/>
+  <text x="48" y="58" class="t">STATUS</text>
+  <text x="648" y="58" class="t">ATTRIBUTES</text>
+  <rect x="48" y="74" width="1104" height="1" fill="#3a3024"/>
+  <rect x="600" y="100" width="1" height="330" fill="#2b241b"/>
+  <text x="48" y="124" class="k">NAME</text><text x="232" y="124" class="v">Micael Lima</text><text x="48" y="166" class="k">CLASS</text><text x="232" y="166" class="v">Full-stack Engineer</text><text x="48" y="208" class="k">ORIGIN</text><text x="232" y="208" class="v">Belém do Pará, Brazil</text><text x="48" y="250" class="k">COVENANT</text><text x="232" y="250" class="v">Starti<tspan class="h" dx="10">Vituax · EdgeDNS</tspan></text><text x="48" y="292" class="k">SOUL LEVEL</text><text x="232" y="292" class="v">5<tspan class="h" dx="10">years in the field</tspan></text><text x="48" y="334" class="k">STARTING GIFT</text><text x="232" y="334" class="v">A business problem</text><text x="48" y="376" class="k">SIDE QUEST</text><text x="232" y="376" class="v">Fatherhood<tspan class="h" dx="10">hardest difficulty</tspan></text><text x="48" y="418" class="k">WEAKNESS</text><text x="232" y="418" class="v">One more try at 2 a.m.</text>
+  <text x="648" y="124" class="a">Vigor</text><text x="790" y="124" class="h">back end · Go, Bun, Elysia, NestJS</text><text x="1152" y="124" class="n" text-anchor="end">40</text>
+  <rect x="648" y="136" width="504" height="5" rx="2.5" fill="#241d16"/>
+  <rect class="bar" style="animation-delay:0.30s" x="648" y="136" width="403" height="5" rx="2.5" fill="url(#gold)"/><text x="648" y="176" class="a">Dexterity</text><text x="790" y="176" class="h">front end · Vue, Svelte, React</text><text x="1152" y="176" class="n" text-anchor="end">38</text>
+  <rect x="648" y="188" width="504" height="5" rx="2.5" fill="#241d16"/>
+  <rect class="bar" style="animation-delay:0.45s" x="648" y="188" width="383" height="5" rx="2.5" fill="url(#gold)"/><text x="648" y="228" class="a">Intelligence</text><text x="790" y="228" class="h">data · MySQL, ClickHouse, Postgres</text><text x="1152" y="228" class="n" text-anchor="end">35</text>
+  <rect x="648" y="240" width="504" height="5" rx="2.5" fill="#241d16"/>
+  <rect class="bar" style="animation-delay:0.60s" x="648" y="240" width="353" height="5" rx="2.5" fill="url(#gold)"/><text x="648" y="280" class="a">Faith</text><text x="790" y="280" class="h">product · discovery, RFCs, PRDs</text><text x="1152" y="280" class="n" text-anchor="end">36</text>
+  <rect x="648" y="292" width="504" height="5" rx="2.5" fill="#241d16"/>
+  <rect class="bar" style="animation-delay:0.75s" x="648" y="292" width="363" height="5" rx="2.5" fill="url(#gold)"/><text x="648" y="332" class="a">Arcane</text><text x="790" y="332" class="h">AI agents · Claude Code, omp, MCP</text><text x="1152" y="332" class="n" text-anchor="end">40</text>
+  <rect x="648" y="344" width="504" height="5" rx="2.5" fill="#241d16"/>
+  <rect class="bar" style="animation-delay:0.90s" x="648" y="344" width="403" height="5" rx="2.5" fill="url(#gold)"/><text x="648" y="384" class="a">Endurance</text><text x="790" y="384" class="h">ops · Docker, CI, load tests</text><text x="1152" y="384" class="n" text-anchor="end">30</text>
+  <rect x="648" y="396" width="504" height="5" rx="2.5" fill="#241d16"/>
+  <rect class="bar" style="animation-delay:1.05s" x="648" y="396" width="302" height="5" rx="2.5" fill="url(#gold)"/>
+</svg>

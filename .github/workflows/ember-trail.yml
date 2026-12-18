@@ -1,0 +1,30 @@
+name: ember trail
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/ember-trail-dark.svg?palette=github-dark&color_snake=#ff7a2f&color_dots=#161210,#3b2a17,#6e4a1d,#b07a2c,#e8b65a
+            dist/ember-trail-light.svg?color_snake=#c2410c&color_dots=#ebe5d9,#ecd3a0,#d9a24f,#b06a1c,#7a3e0c
+
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
